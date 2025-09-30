@@ -1,0 +1,46 @@
+admissions:
+  - Zulassung
+  - Zulassungsvoraussetzungen
+  - Bewerbung
+  - Bewerbungsfrist
+  - Fristen
+  - Unterlagen
+  - Nachweise
+  - Sprachnachweis
+  - Sprachkenntnisse
+  - NC
+  - Zulassungsbeschränkung
+  - Uni-Assist
+  - Bewerbungsportal
+  - Online-Bewerbung
+  - Einschreibung
+  - Immatrikulation
+programs:
+  - Studiengang
+  - Studienangebot
+  - Degree Program
+  - Modulhandbuch
+  - Prüfungsordnung
+  - Curriculum
+  - Schwerpunkt
+semester:
+  - Wintersemester
+  - Sommersemester
+  - Winter term
+  - Summer term
+language:
+  - Unterrichtssprache
+  - Lehrsprache
+  - German
+  - Deutsch
+  - Englisch
+  - English
+  - B2
+  - C1
+  - TestDaF
+  - DSH
+fees:
+  - Studiengebühren
+  - Semesterbeitrag
+  - Tuition
+  - Fees
