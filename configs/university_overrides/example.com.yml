@@ -1,0 +1,8 @@
+university_name: Beispiel Universität
+university_type: public
+crawler:
+  allowed_subdomains:
+    - example.com
+extra_keywords:
+  programs:
+    - Informatik
